@@ -1,0 +1,5 @@
+{
+  "server_port": 8080,
+  "secret_key": "",
+  "size_limit": "25M"
+}
